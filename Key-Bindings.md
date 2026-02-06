@@ -36,7 +36,7 @@ This page combines the man page and the current `KeyDispatcher` mapping.
 - `Ctrl+O`, `F3`: open another file.
 - `Ctrl+L`: redraw.
 - `Ctrl+Z`: suspend.
-- `Ctrl+Q`: quit immediately.
+- `Ctrl+C`, `Ctrl+Q`: quit immediately.
 - `Ctrl+X`, `F10`: save/quit prompt.
 - `F1`, `Alt+H`: help.
 
@@ -44,7 +44,7 @@ This page combines the man page and the current `KeyDispatcher` mapping.
 
 - `Ctrl+Space`, `F9`, `v`: set mark.
 - `Ctrl+D`, `Alt+W`, `F7`, `y`: copy region.
-- `Ctrl+C` / `Ctrl+Shift+C`: copy selection to system clipboard (OSC 52).
+- `Ctrl+Shift+C`: copy selection to system clipboard (OSC 52).
 - `Ctrl+Y`, `Insert`, `F8`, `p`: yank/paste.
 - `Alt+Y`, `F11`: yank to file.
 - `Alt+I`, `F12`: fill selection with string (hex or ASCII).
